@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>selfeel music ｜ ポピュラー音楽 ― 3つのアルバムを全曲フルで</title>
-<meta name="description" content="音楽レーベル selfeel music の架空アーティスト4グループ（SF STELLAR MIRAGE／JACK the earth／PRISPOP／Nostalfee）を紹介する、藤永の趣味のページ。クリスマスアルバム「Christmas Magic」、合同アルバム「THE GRAND SHOWCASE」、ワークアウト向けミニアルバム「SELFEEL TRI-FORCE VIBES」は、全曲お聴きいただけます。" />
+<meta name="description" content="音楽レーベル selfeel music の架空アーティスト4グループ（SF STELLAR MIRAGE／JACK the earth／PRISPOP／Nostalfee）を紹介する、藤永の趣味のページ。クリスマスアルバム「Christmas Magic」、4グループのクリスマスミニアルバム「CHRISTMAS FANTASIA」、合同アルバム「THE GRAND SHOWCASE」、ワークアウト向けミニアルバム「SELFEEL TRI-FORCE VIBES」は、全曲お聴きいただけます。" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet" />
@@ -346,19 +346,49 @@
             <span class="all-label">アルバム全曲を通して聴く</span>
           </button>
         </div>
-        <div class="pick-plays on-dark" id="cm-plays" aria-label="Christmas Magic 全10曲"></div>
+        <button type="button" class="fold-btn" aria-expanded="true" aria-controls="cm-plays" data-open="true" data-open-with="cm-all" data-open-label="曲リストを開く（全10曲）" data-close-label="曲リストを閉じる"><span class="fold-label">曲リストを閉じる</span><span class="fold-arrow" aria-hidden="true">▲</span></button>
+        <div class="pick-plays on-dark fold-body" id="cm-plays" aria-label="Christmas Magic 全10曲"></div>
         <p class="plays-note">各曲の再生ボタンを押すと、その曲をお聴きいただけます。</p>
       </div>
     </article>
   </section>
 
-  <!-- ===== 合同アルバム：THE GRAND SHOWCASE ===== -->
+
+  <!-- ===== 合同アルバム：CHRISTMAS FANTASIA / THE GRAND SHOWCASE ===== -->
   <section id="showcase">
     <div class="sec-head">
       <span class="latin">Special Project</span>
       <h2 class="mincho">4グループ合同アルバム</h2>
       <div class="rule"></div>
     </div>
+
+    <article class="showcase">
+      <div class="showcase-photo">
+        <img src="christmas-fantasia.jpg" alt="アルバム「CHRISTMAS FANTASIA」のジャケット。オーナメントの中に4グループが集まった、緑と金のクリスマスデザイン" loading="lazy" />
+      </div>
+      <div class="showcase-body">
+        <h3 class="mincho"><span class="latin">CHRISTMAS FANTASIA</span>クリスマスファンタジア</h3>
+        <p>4グループが集まった、クリスマスのミニアルバムです。合同曲「Under the Winter Glow」で幕を開け、各グループのクリスマスソングが続き、最後は全員で歌うバラード「Winter's Sweet Reflection」で静かに締めくくります。</p>
+        <p>全6曲お聴きいただけます。途中の曲からでも、そこから最後まで通して聴けます。</p>
+        <ul class="showcase-meta">
+          <li>全6曲</li>
+          <li>4グループ総出演</li>
+          <li>クリスマスミニアルバム</li>
+        </ul>
+        <div class="all-row">
+          <button type="button" class="all-btn" id="cf-all" aria-label="CHRISTMAS FANTASIA を全曲通して聴く">
+            <svg class="ic-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>
+            <svg class="ic-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.6z"/></svg>
+            <span class="all-label">アルバム全曲を通して聴く</span>
+          </button>
+        </div>
+        <button type="button" class="fold-btn" aria-expanded="false" aria-controls="cf-plays" data-open="false" data-open-with="cf-all" data-open-label="曲リストを開く（全6曲）" data-close-label="曲リストを閉じる"><span class="fold-label">曲リストを開く（全6曲）</span><span class="fold-arrow" aria-hidden="true">▼</span></button>
+        <div class="on-dark fold-body" id="cf-plays" aria-label="CHRISTMAS FANTASIA 全6曲" hidden></div>
+        <p class="plays-note">各曲の再生ボタンを押すと、その曲をお聴きいただけます。曲名の下には、その曲を歌うグループ名を表示しています。</p>
+      </div>
+    </article>
+
+
 
     <article class="showcase">
       <div class="showcase-photo">
@@ -381,7 +411,8 @@
             <span class="all-label">アルバム全曲を通して聴く</span>
           </button>
         </div>
-        <div class="on-dark" id="sc-plays" aria-label="THE GRAND SHOWCASE 全30曲"></div>
+        <button type="button" class="fold-btn" aria-expanded="false" aria-controls="sc-plays" data-open="false" data-open-with="sc-all" data-open-label="曲リストを開く（全30曲）" data-close-label="曲リストを閉じる"><span class="fold-label">曲リストを開く（全30曲）</span><span class="fold-arrow" aria-hidden="true">▼</span></button>
+        <div class="on-dark fold-body" id="sc-plays" aria-label="THE GRAND SHOWCASE 全30曲" hidden></div>
         <p class="plays-note">各曲の再生ボタンを押すと、その曲をお聴きいただけます（サウンドロゴは短い曲のため、そのままの長さです）。</p>
       </div>
     </article>
@@ -418,7 +449,8 @@
             <span class="all-label">アルバム全曲を通して聴く</span>
           </button>
         </div>
-        <div class="on-dark" id="tf-plays" aria-label="SELFEEL TRI-FORCE VIBES 全9曲"></div>
+        <button type="button" class="fold-btn" aria-expanded="false" aria-controls="tf-plays" data-open="false" data-open-with="tf-all" data-open-label="曲リストを開く（全9曲）" data-close-label="曲リストを閉じる"><span class="fold-label">曲リストを開く（全9曲）</span><span class="fold-arrow" aria-hidden="true">▼</span></button>
+        <div class="on-dark fold-body" id="tf-plays" aria-label="SELFEEL TRI-FORCE VIBES 全9曲" hidden></div>
         <p class="plays-note">各曲の再生ボタンを押すと、その曲をお聴きいただけます。曲名の下には、その曲を歌うグループ名を表示しています。</p>
       </div>
     </article>
@@ -653,6 +685,17 @@ var CM_TRACKS = [
   { t: "HEART OF GOLD AND FIRE", src: "cm-10.m4a", dur: 181 }
 ];
 
+
+/* --- CHRISTMAS FANTASIA：全6曲・フル（g＝担当グループ） --- */
+var CF_TRACKS = [
+  { t: "Under the Winter Glow", g: "4グループ合同", src: "cf-01.m4a", dur: 180 },
+  { t: "Supernova Holiday", g: "SF STELLAR MIRAGE", src: "cf-02.m4a", dur: 178 },
+  { t: "The Mistletoe Shuffle", g: "JACK the earth", src: "cf-03.m4a", dur: 181 },
+  { t: "KIRA-RION! 聖なる夜の魔法", g: "Nostalfee", src: "cf-04.m4a", dur: 182 },
+  { t: "Tokyo Velvet", g: "PRISPOP", src: "cf-05.m4a", dur: 178 },
+  { t: "Winter's Sweet Reflection", g: "4グループ合同", src: "cf-06.m4a", dur: 182 }
+];
+
 /* --- THE GRAND SHOWCASE：全30曲・フル --- */
 var SC_BLOCKS = [
   { head: "オープニング ― 4グループ合同", tracks: [
@@ -719,7 +762,7 @@ var currentRow = null;
 var currentAlbum = null;   /* "cm" | "sc" | "tf" */
 var albumIdx = -1;         /* アルバム内での位置 */
 var continuous = false;    /* 通し再生モードかどうか */
-var ALBUMS = { cm: [], sc: [], tf: [] };
+var ALBUMS = { cm: [], cf: [], sc: [], tf: [] };
 var ALL_BTNS = {};
 
 function fmt(sec) {
@@ -919,6 +962,15 @@ CM_TRACKS.forEach(function (tr, i) {
   cmBox.appendChild(row);
 });
 
+
+var cfBox = document.getElementById("cf-plays");
+CF_TRACKS.forEach(function (tr, i) {
+  var row = buildPlayer(tr, { num: i + 1, album: "cf" });
+  row._idx = ALBUMS.cf.length;
+  ALBUMS.cf.push(row);
+  cfBox.appendChild(row);
+});
+
 var scBox = document.getElementById("sc-plays");
 SC_BLOCKS.forEach(function (block) {
   var head = document.createElement("h4");
@@ -942,6 +994,7 @@ TF_TRACKS.forEach(function (tr, i) {
 });
 
 bindAllBtn("cm-all", "cm");
+bindAllBtn("cf-all", "cf");
 bindAllBtn("sc-all", "sc");
 bindAllBtn("tf-all", "tf");
 updateAllBtns();
@@ -1033,9 +1086,9 @@ if (_scBox) {
 document.querySelectorAll(".player").forEach(function (row) {
   var artist = "";
   if (row._album === "cm") artist = "SF STELLAR MIRAGE";
-  else if (row._album === "tf") {
+  else if (row._album === "tf" || row._album === "cf") {
     var g = row.querySelector(".p-group");
-    artist = g ? g.textContent : "SELFEEL TRI-FORCE VIBES";
+    artist = g ? g.textContent : "CHRISTMAS FANTASIA";
   } else if (row._album === "sc") artist = row._rtArtist || "THE GRAND SHOWCASE";
   var t = row.querySelector(".p-title");
   row._rtTarget = artist + "｜" + (t ? t.textContent : "");
@@ -1305,6 +1358,41 @@ mainBtn.addEventListener("click", function () {
     var reduce=false;
     try{reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;}catch(e){}
     window.scrollTo({top:0,behavior:reduce?"auto":"smooth"});
+  });
+})();
+</script>
+
+<!-- 曲リスト折りたたみ（2026-12-11） -->
+<style>
+.fold-btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;min-height:52px;margin:18px 0 4px;padding:12px 20px;border-radius:999px;border:1px solid rgba(227,185,111,.65);background:rgba(227,185,111,.14);color:#f3e3bd;font-family:inherit;font-size:.95rem;font-weight:700;letter-spacing:.06em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.fold-btn:active{transform:scale(.98)}
+.fold-btn .fold-arrow{font-size:.8rem;line-height:1}
+.triforce .fold-btn{border-color:rgba(140,200,255,.65);background:rgba(140,200,255,.12);color:#cfe6ff}
+.fold-body[hidden]{display:none}
+</style>
+
+<script>
+(function(){
+  function setFold(btn, body, open){
+    body.hidden = !open;
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    var label = btn.querySelector(".fold-label");
+    var arrow = btn.querySelector(".fold-arrow");
+    if(label) label.textContent = open ? btn.getAttribute("data-close-label") : btn.getAttribute("data-open-label");
+    if(arrow) arrow.textContent = open ? "\u25B2" : "\u25BC";
+  }
+  document.querySelectorAll(".fold-btn").forEach(function(btn){
+    var body = document.getElementById(btn.getAttribute("aria-controls"));
+    if(!body) return;
+    setFold(btn, body, btn.getAttribute("data-open") === "true");
+    btn.addEventListener("click", function(){
+      setFold(btn, body, body.hidden);
+    });
+    var opener = btn.getAttribute("data-open-with");
+    if(opener){
+      var ob = document.getElementById(opener);
+      if(ob) ob.addEventListener("click", function(){ setFold(btn, body, true); });
+    }
   });
 })();
 </script>
