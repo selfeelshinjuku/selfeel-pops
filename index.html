@@ -1396,5 +1396,25 @@ mainBtn.addEventListener("click", function () {
   });
 })();
 </script>
+<script>
+/* ページを閉じたり、他のアプリ・タブに移ったりしたら再生を止める。
+   戻ってきても勝手には再開せず、再生ボタンを押すまで止まったまま。 */
+(function () {
+  function pauseAllAudio() {
+    var list = document.querySelectorAll("audio");
+    for (var i = 0; i < list.length; i++) {
+      if (!list[i].paused) list[i].pause();
+    }
+    /* DOMに無い Audio オブジェクト（ポピュラー音楽ページ）も止める */
+    if (typeof audio !== "undefined" && audio && !audio.paused) audio.pause();
+    var lp = document.getElementById("logoPlayer");
+    if (lp) lp.classList.remove("playing");
+  }
+  document.addEventListener("visibilitychange", function () {
+    if (document.hidden) pauseAllAudio();
+  });
+  window.addEventListener("pagehide", pauseAllAudio);
+})();
+</script>
 </body>
 </html>
